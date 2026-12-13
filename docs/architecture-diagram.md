@@ -19,7 +19,7 @@ flowchart LR
     end
 
     DISCORD["Discord"]
-    GRAFANA["Grafana (Amazon Lightsail)<br/>CDK管理外"]
+    GRAFANA["Grafana (MiniServer の Docker)<br/>CDK管理外・Tailscale の中だけ"]
 
     D -- "MQTT / X.509証明書" --> IOT
     IOT -- "$aws/things/+/shadow/update/accepted" --> RULE
