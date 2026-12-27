@@ -22,7 +22,7 @@ export function createDeviceMonitor(stack: cdk.Stack): lambda.IFunction {
     functionId: 'WaterWatcherDeviceMonitorCdkFunction',
     logGroupId: 'WaterWatcherDeviceMonitorCdkFunctionLogGroupCustom',
     functionName: FUNCTION_NAME,
-    runtime: lambda.Runtime.NODEJS_18_X,
+    runtime: lambda.Runtime.NODEJS_24_X,
     entry: path.join(__dirname, '../../lambda/device/device-monitor/device-monitor-handler.ts'),
     depsLockFilePath: path.join(__dirname, '../../package-lock.json'),
     description: 'Alerts via Discord when a WaterWatcher device stops reporting for longer than the configured threshold',

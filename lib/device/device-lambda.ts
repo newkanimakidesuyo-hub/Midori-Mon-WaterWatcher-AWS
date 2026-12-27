@@ -18,7 +18,7 @@ const NOTIFICATION_LAMBDAS: LambdaWithLogGroupConfig[] = [
     functionId: 'WaterWatcherNotificationCdkFunction',
     logGroupId: 'WaterWatcherNotificationCdkFunctionLogGroupCustom',
     functionName: 'Midori-Mon-WaterWatcher-Notification-cdk',
-    runtime: lambda.Runtime.NODEJS_18_X,
+    runtime: lambda.Runtime.NODEJS_24_X,
     entry: path.join(__dirname, '../../lambda/device/notification/notification-handler.ts'),
     depsLockFilePath: path.join(__dirname, '../../package-lock.json'),
     description: 'Sends a Discord alert and writes sensor readings to DynamoDB when a WaterWatcher device reports its IoT Shadow',
