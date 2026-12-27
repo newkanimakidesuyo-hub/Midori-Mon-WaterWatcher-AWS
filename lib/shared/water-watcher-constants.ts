@@ -1,5 +1,6 @@
 // device / graph の両スタックから参照するDynamoDBテーブル名・Thing名。
-// 実体（テーブル・Thing）はCDK未管理（既存デプロイ済みリソースをfromTableName等で参照するのみ）。
+// 実体は 2026-12-27 にCDKへ取り込んだ（テーブル=FoundationStack、Thing=DeviceStack）。
+// 他のスタックからは、引き続きこの名前で参照する。
 // ここでの定義がズレると、Lambda側の権限設定と実際のテーブル名が食い違うため、必ずこのファイルを唯一の情報源とする。
 
 export const MOISTURE_TABLE_NAME = 'Midori-Mon-WaterWatcher-DB-MoistureSensor';
